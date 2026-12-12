@@ -1,0 +1,22 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+open-math-agents a713ec055a6ab19e86c4405caf4024b99e96fcbd
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53
+Reduction blob b4c9f1c865a9bfc5222f84a976ae848b765f517c
+
+Build completed successfully (8987 jobs).
+Checking CollisionBound
+'SixteenRays.midpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixteenRays.cross' depends on axioms: [propext, Quot.sound]
+'SixteenRays.cross_reflected' depends on axioms: [propext, Quot.sound]
+'SixteenRays.counterfamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking RowIndex
+Checking Edges
+Checking Euclidean
+Checking OMAReductions/R_Erdos657_erdos_657_variants_higher_dim_R1
+Checking Sharp
+'SixteenRays.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SixteenRays.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+At n = 350, the threshold is 21,437,500.
+Selected pairs 21,678,842. All eligible cross-ray pairs 25,004,840.
